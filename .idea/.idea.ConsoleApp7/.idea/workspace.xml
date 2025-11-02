@@ -7,12 +7,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="fbba4bd3-bf20-403c-a8d9-a5d6a95c5409" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ConsoleApp7.sln" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ConsoleApp7/ConsoleApp7.csproj" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ConsoleApp7/Program.cs" afterDir="false" />
-    </list>
+    <list default="true" id="fbba4bd3-bf20-403c-a8d9-a5d6a95c5409" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -37,9 +32,10 @@
     ".NET Project.ConsoleApp7.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "main",
     "junie.onboarding.icon.badge.shown": "true",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
@@ -82,7 +78,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1762098575955</updated>
-      <workItem from="1762098577277" duration="1977000" />
+      <workItem from="1762098577277" duration="2322000" />
     </task>
     <servers />
   </component>
